@@ -1048,7 +1048,7 @@ async function fetchDiscordMembers(){
       page++;
       if(page%5===0) toast(`جلب الأعضاء... ${discordMembers.length}`,'i');
       if(data.length<100) break;
-      await new Promise(res=>setTimeout(res,500));
+      await new Promise(res=>setTimeout(res,1000));
     }
     if(discordMembers.length>0){
       syncMembersFromDiscord();
